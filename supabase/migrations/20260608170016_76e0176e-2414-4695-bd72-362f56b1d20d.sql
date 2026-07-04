@@ -1,0 +1,12 @@
+GRANT SELECT ON public.features TO anon, authenticated;
+GRANT SELECT ON public.services TO anon, authenticated;
+GRANT SELECT ON public.tools TO anon, authenticated;
+GRANT SELECT ON public.payment_policies TO anon, authenticated;
+GRANT SELECT ON public.hero_content TO anon, authenticated;
+GRANT SELECT ON public.about_content TO anon, authenticated;
+GRANT SELECT ON public.reviews TO anon, authenticated;
+GRANT SELECT ON public.portfolio_items TO anon, authenticated;
+GRANT SELECT ON public.section_visibility TO anon, authenticated;
+GRANT SELECT ON public.theme_settings TO anon, authenticated;
+GRANT SELECT ON public.channels TO anon, authenticated;
+GRANT ALL ON public.features, public.services, public.tools, public.payment_policies, public.hero_content, public.about_content, public.reviews, public.portfolio_items, public.section_visibility, public.theme_settings, public.channels TO service_role;
